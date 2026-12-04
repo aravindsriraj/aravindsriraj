@@ -49,20 +49,20 @@
 <table>
   <tr>
     <td align="center" width="25%">
-      <h2>$60K–100K</h2>
-      <sub><b>Annual savings</b><br/>support automation deflecting 18→75 tickets/mo</sub>
+      <h2>~30 sec</h2>
+      <sub><b>Deck prep</b><br/>down from ~2 hours · Relay, used on every customer account</sub>
     </td>
     <td align="center" width="25%">
-      <h2>700K+</h2>
-      <sub><b>Assets documented</b><br/>50 customers in 14 days · 90%+ acceptance</sub>
+      <h2>&lt;2 min</h2>
+      <sub><b>Lost-deal analysis</b><br/>down from ~1 week · 25×+ loss-analysis throughput</sub>
     </td>
     <td align="center" width="25%">
-      <h2>450×</h2>
-      <sub><b>Faster</b><br/>than manual documentation workflows</sub>
+      <h2>200+/mo</h2>
+      <sub><b>Support tickets handled</b><br/>up from 50 · $30K–$50K saved a year</sub>
     </td>
     <td align="center" width="25%">
-      <h2>75%</h2>
-      <sub><b>Correctness</b><br/>ticket-to-PR agent, up from 40%</sub>
+      <h2>70%</h2>
+      <sub><b>First-pass correctness</b><br/>ticket-to-PR coding agent, up from 40%</sub>
     </td>
   </tr>
 </table>
@@ -77,10 +77,11 @@
 
 | Project | What it does | Impact |
 |---|---|---|
-| **Nora — Support Automation** | AI agent that resolves customer support tickets end-to-end | 18→75 tickets/mo deflected · **$60K–100K** saved |
-| **Mothership — Ticket→PR** | Turns support tickets into working pull requests | correctness **40% → 75%** |
-| **Description Agent** | Auto-documents data assets across the catalog | **700K+ assets** · 50 customers / 14 days · **450×** faster |
-| **Metrics Glossary Agent** | Generates & maintains metric definitions | **70%** effort reduction |
+| **Relay — Customer Success Agent** | Keeps long-term memory per account, tracks stakeholders and risks, drafts follow-ups minutes after calls, builds decks and renewal briefings | Used on **every customer account** · deck prep **~2 hrs → ~30 sec** · two-year renewal briefings in **~14 min** |
+| **Closed Lost Agent** | Runs when a deal is lost in Salesforce and turns Gong calls, emails, Slack and docs into a loss reason or a two-page root-cause analysis | **~1 week → under 2 min** per analysis · **25×+** loss-analysis throughput |
+| **Mothership — Ticket→PR** | Coding agent that picks up Linear tickets, works in an isolated Cloudflare sandbox and opens a review-ready GitHub PR | first-pass correctness **40% → 70%** on our eval benchmark |
+| **Nora — Support Automation** | Atlan's Zendesk support agent: answers from the docs, routes to specialist sub-agents, hands off to a human when it should | **50 → 200+** tickets/mo · **20–30%** resolved end to end · first response **under 5 min** for 80% · **$30K–$50K** saved a year |
+| **Metrics Glossary Agent** | Finds KPIs in BI tools and SQL lineage and writes a governed metrics glossary | **70%** less effort to document a metric |
 
 ---
 
