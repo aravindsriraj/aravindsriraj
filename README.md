@@ -5,7 +5,7 @@
 <div align="center">
 
 <a href="https://github.com/aravindsriraj">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=3200&pause=900&color=6D8EF6&center=true&vCenter=true&width=760&lines=Hi%2C+I'm+Aravindan+TR+%F0%9F%91%8B;Software+Engineer+II+%E2%80%94+AI+%2F+Agentic+Systems;I+build+multi-agent+AI+that+ships+real+impact" alt="typing header" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=3200&pause=900&color=6D8EF6&center=true&vCenter=true&width=760&lines=Hi%2C+I'm+Aravindan+TR+%F0%9F%91%8B;Applied+AI+%C2%B7+Forward+Deployed+Engineer;I+build+AI+agents+that+ship+real+impact" alt="typing header" />
 </a>
 
 <br/>
@@ -15,6 +15,11 @@
 </p>
 
 <p>
+  🟢 <b>Open to roles</b> — Applied AI Engineer · Forward Deployed Engineer · Software Engineer &nbsp;|&nbsp; 📍 Chennai, India &nbsp;|&nbsp; available now
+</p>
+
+<p>
+  <a href="https://aravindan.cc"><img src="https://img.shields.io/badge/Portfolio-aravindan.cc-6D8EF6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/aravindan-tr"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:aravindsriraj@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://github.com/aravindsriraj"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
@@ -24,10 +29,10 @@
 <!-- ── quick nav ── -->
 <p>
   <a href="#-impact-ive-shipped">⚡ Impact</a> &nbsp;•&nbsp;
+  <a href="#-highlighted-work--atlan">💡 Atlan</a> &nbsp;•&nbsp;
+  <a href="#-what-im-building">🔨 Projects</a> &nbsp;•&nbsp;
   <a href="#-what-i-love-working-on">🚀 About</a> &nbsp;•&nbsp;
   <a href="#-tech-i-use-daily">🧰 Stack</a> &nbsp;•&nbsp;
-  <a href="#-github-stats">📊 Stats</a> &nbsp;•&nbsp;
-  <a href="#-highlighted-work--atlan">💡 Work</a> &nbsp;•&nbsp;
   <a href="#-lets-build-something">📫 Connect</a>
 </p>
 
@@ -63,6 +68,80 @@
 </table>
 
 </div>
+
+---
+
+### 💡 Highlighted Work @ Atlan
+
+<sub><b>Software Engineer II (AI)</b> · Atlan · Feb 2024 – Jun 2026</sub>
+
+| Project | What it does | Impact |
+|---|---|---|
+| **Nora — Support Automation** | AI agent that resolves customer support tickets end-to-end | 18→75 tickets/mo deflected · **$60K–100K** saved |
+| **Mothership — Ticket→PR** | Turns support tickets into working pull requests | correctness **40% → 75%** |
+| **Description Agent** | Auto-documents data assets across the catalog | **700K+ assets** · 50 customers / 14 days · **450×** faster |
+| **Metrics Glossary Agent** | Generates & maintains metric definitions | **70%** effort reduction |
+
+---
+
+### 🔨 What I'm Building
+
+<sub>Things I've built on my own since Atlan, all public on GitHub.</sub>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/aravindsriraj/walkie">🎬 Walkie</a></h4>
+      Walk through a feature once in Chrome. Get a narrated tutorial video and a step-by-step help article, in 20 languages, ready for your docs site.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Self--hosted-555555?style=flat-square"/>
+      <br/><sub><a href="https://aravindsriraj.github.io/walkie/">Website & 80-second tour →</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/aravindsriraj/design-content-studio">🎨 Design Content Studio</a></h4>
+      An AI designer that works from your brand: posts, ads, charts, PDFs and short films with voiceover, checked against your brand before delivery.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Google_ADK-4285F4?style=flat-square&logo=google&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Cloud_Run-4285F4?style=flat-square&logo=googlecloud&logoColor=white"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/aravindsriraj/claude-code-mods">🧩 Claude Code Mods</a></h4>
+      Four mods for Claude Code: a prompt enhancer, a visual design-direction picker, an assumption tracker and an idea shelf.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Hooks_API-000000?style=flat-square"/>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/aravindsriraj/cua-agent-system">🖱️ cua: teach a web app once</a></h4>
+      Record a web task once with Gemini computer use, then replay it as plain code: typed capabilities, checkpoints, and a human handoff when a new screen appears.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Gemini_Computer_Use-8E75B2?style=flat-square&logo=googlegemini&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/aravindsriraj/voicebridge">🗣️ Voicebridge</a></h4>
+      A faster, private voice for people who can't speak: a few typed letters or tapped pictures become a spoken sentence, on-device first.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Firebase_AI_Logic-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
+      <img src="https://img.shields.io/badge/iOS_%26_Web-000000?style=flat-square&logo=apple&logoColor=white"/>
+      <br/><sub><a href="https://voicebridge-hybrid.web.app">Try it live →</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/aravindsriraj/natural-language-insights-engine">📊 Natural Language Insights Engine</a></h4>
+      Ask questions about any transactional CSV in plain English. Answers carry the SQL that produced them, or a refusal that says what the data would need.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Text--to--SQL-4B8BBE?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white"/>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -124,35 +203,7 @@
 <!-- Auto-generated in-repo by .github/workflows/metrics.yml (lowlighter/metrics) — renders off GitHub's CDN, never rate-limited -->
 <img src="./metrics.svg" alt="GitHub metrics" width="80%"/>
 
-<br/>
-
-<!-- Full-year commit heatmap (isocalendar) -->
-<img src="./metrics-habits.svg" alt="Commit activity heatmap" width="80%"/>
-
-<br/>
-
-<!-- Contribution activity over time -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=aravindsriraj&bg_color=0d1117&color=6d8ef6&line=6d8ef6&point=c9d1d9&area=true&area_color=6d8ef6&hide_border=true&title_color=6d8ef6" alt="contribution activity graph" width="95%"/>
-
 </div>
-
-<!-- ── snake contribution animation (self-hosted on the output branch) ── -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aravindsriraj/aravindsriraj/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aravindsriraj/aravindsriraj/output/github-snake.svg" />
-  <img alt="github contribution snake animation" src="https://raw.githubusercontent.com/aravindsriraj/aravindsriraj/output/github-snake.svg" width="100%" />
-</picture>
-
----
-
-### 💡 Highlighted Work @ Atlan
-
-| Project | What it does | Impact |
-|---|---|---|
-| **Nora — Support Automation** | AI agent that resolves customer support tickets end-to-end | 18→75 tickets/mo deflected · **$60K–100K** saved |
-| **Mothership — Ticket→PR** | Turns support tickets into working pull requests | correctness **40% → 75%** |
-| **Description Agent** | Auto-documents data assets across the catalog | **700K+ assets** · 50 customers / 14 days · **450×** faster |
-| **Metrics Glossary Agent** | Generates & maintains metric definitions | **70%** effort reduction |
 
 ---
 
@@ -168,6 +219,7 @@
 
 ### 📫 Let's build something
 
+<a href="https://aravindan.cc"><img src="https://img.shields.io/badge/See_my_portfolio-6D8EF6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/aravindan-tr"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:aravindsriraj@gmail.com"><img src="https://img.shields.io/badge/Say_Hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
